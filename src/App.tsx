@@ -103,8 +103,8 @@ export default function App() {
             <button
               type="button"
               onClick={() => setShowDonateDialog(true)}
-              title="Support Development"
-              aria-label="Support Development"
+              title="About"
+              aria-label="About"
               className="w-10 h-10 rounded-2xl overflow-hidden flex items-center justify-center shadow-xs shrink-0 bg-[#0c0a14] border border-[#6834cd]/50 cursor-pointer transition-transform duration-150 active:scale-95"
             >
               <img
@@ -217,16 +217,13 @@ export default function App() {
               color: isDark ? '#E6E1E5' : '#1D1B20',
             }}
           >
-            {/* Title Row */}
-            <div className="flex items-center gap-1.5 mb-1.5">
-              <span className="text-[15px] select-none">❤️</span>
-              <h3
-                className="font-bold text-base tracking-tight"
-                style={{ color: isDark ? '#E6E1E5' : '#1D1B20' }}
-              >
-                Support Development
-              </h3>
-            </div>
+            {/* Title */}
+            <h3
+              className="font-bold text-base tracking-tight mb-1.5"
+              style={{ color: isDark ? '#E6E1E5' : '#1D1B20' }}
+            >
+              Sound Amplifier
+            </h3>
 
             {/* Content Text */}
             <p

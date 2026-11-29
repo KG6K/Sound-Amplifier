@@ -217,18 +217,12 @@ class MainActivity : ComponentActivity() {
                             .fillMaxWidth()
                             .padding(start = 18.dp, end = 18.dp, top = 14.dp, bottom = 10.dp)
                     ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Text(text = "❤️", fontSize = 15.sp)
-                            Text(
-                                text = "Support Development",
-                                fontSize = 16.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = MaterialTheme.colorScheme.onSurface
-                            )
-                        }
+                        Text(
+                            text = "Sound Amplifier",
+                            fontSize = 16.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurface
+                        )
 
                         Spacer(modifier = Modifier.height(6.dp))
 
