@@ -4,7 +4,7 @@ import { MaterialSlider } from './components/MaterialSlider';
 
 export default function App() {
   // Booster State - 0% boost is default/off, >0% is active
-  const BUILD_VERSION_CODE = 8;
+  const BUILD_VERSION_CODE = 9;
   const [boostPercentage, setBoostPercentage] = useState<number>(0);
   const [lastBoostPercentage, setLastBoostPercentage] = useState<number>(() => {
     try {
@@ -244,7 +244,7 @@ export default function App() {
                   color: isDark ? '#381E72' : '#FFFFFF',
                 }}
               >
-                <span>⚡ Donate by UPI</span>
+                <span>☕ Buy Me a Coffee</span>
               </a>
 
               {/* Material 3 Tonal Filled Box (36px, borderless) */}

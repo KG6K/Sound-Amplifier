@@ -259,7 +259,7 @@ class MainActivity : ComponentActivity() {
                             contentAlignment = Alignment.Center
                         ) {
                             Text(
-                                text = "⚡ Donate by UPI",
+                                text = "☕ Buy Me a Coffee",
                                 fontWeight = FontWeight.SemiBold,
                                 fontSize = 12.sp,
                                 color = MaterialTheme.colorScheme.onPrimary

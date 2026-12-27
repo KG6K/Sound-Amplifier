@@ -32,7 +32,7 @@ jobs:
       - name: Prepare APK and Release Notes
         run: |
           mkdir -p release-output
-          TAG_NAME="${GITHUB_REF_NAME:-v1.0.5}"
+          TAG_NAME="${GITHUB_REF_NAME:-v1.0.6}"
           VERSION_CODE="$(grep -E 'versionCode\s*=' app/build.gradle.kts | head -n 1 | grep -oE '[0-9]+')"
           cp app/build/outputs/apk/release/*.apk "release-output/SoundAmplifier-${TAG_NAME}.apk"
           CHANGELOG_FILE="fastlane/metadata/android/en-US/changelogs/${VERSION_CODE}.txt"

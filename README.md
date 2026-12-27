@@ -13,31 +13,22 @@ An open-source, copylefted Sound Amplifier for Android.
 
 ## Building from Source
 
-### Prerequisites
-- **JDK 17**
-- **Android SDK** (API 35 / Android 15 platform and build tools)
+**Prerequisites**: **JDK 17** and **Android SDK API 35** (`platforms;android-35` & `build-tools;35.0.0`).
 
-### Command Line (Gradle)
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/KG6K/Sound-Amplifier.git
-   cd Sound-Amplifier
-   ```
-2. Build a debug APK:
-   ```bash
-   ./gradlew assembleDebug
-   ```
-   Output: `app/build/outputs/apk/debug/app-debug.apk`
-3. Build a release APK (with R8 minification and resource shrinking):
-   ```bash
-   ./gradlew assembleRelease
-   ```
-   Output: `app/build/outputs/apk/release/app-release.apk`
+```bash
+git clone https://github.com/KG6K/Sound-Amplifier.git
+cd Sound-Amplifier
+./gradlew assembleDebug    # Debug APK   -> app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease  # Release APK -> app/build/outputs/apk/release/app-release.apk
+```
 
-   *(On Windows, use `gradlew.bat` instead of `./gradlew`. To sign a release build with your own keystore, replace `keystore/release.jks` and set `KEYSTORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD`.)*
+For full step-by-step instructions, see **[BUILD.md](BUILD.md)**:
 
-### Android Studio
-Open the cloned `Sound-Amplifier` folder in Android Studio, let Gradle sync finish, and run the `app` configuration on a device or emulator.
+- **[Termux (Native ARM64 on Android)](BUILD.md#termux-native-arm64-on-android)** — includes the required `aapt2` override and low-RAM tips
+- **[Linux (Ubuntu / Debian & Arch Linux)](BUILD.md#linux-ubuntu--debian--arch-linux)**
+- **[Windows (PowerShell & Command Prompt)](BUILD.md#windows-powershell--command-prompt)**
+- **[Android Studio](BUILD.md#android-studio)**
+- **[Custom Release Signing](BUILD.md#custom-release-signing)** & **[Troubleshooting](BUILD.md#troubleshooting)**
 
 ## Built With
 

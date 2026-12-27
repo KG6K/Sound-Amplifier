@@ -1,0 +1,3 @@
+- Changed the logo-triggered dialog heading from Support Development (with heart icon) to plain Sound Amplifier and updated the logo accessibility label to About.
+- Renamed the primary dialog button from Donate by UPI to Buy Me a Coffee (with coffee icon) while keeping the existing UPI payment link and fallback notice.
+- Added concise Building from Source instructions in README.md linking to a new detailed BUILD.md guide covering Termux (native ARM64 with non-destructive aapt2 override), Linux (Ubuntu/Debian and Arch), Windows, Android Studio, custom release signing, and troubleshooting.
